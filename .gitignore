@@ -1,0 +1,15 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# test artifacts
+_shots/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# caches
+.cache/
